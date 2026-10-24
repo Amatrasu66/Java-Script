@@ -18,3 +18,6 @@ three type of scopes
 2. var dosen't respect the block
 3. let is block scoped and respects it 
 4. let can be used with its parent braces
+
+well i don't get it
+dammit
